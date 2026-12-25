@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NerdPOS: a point of sale for Egyptian restaurants</title>
+<meta name="description" content="A point of sale for Egyptian restaurants. The waiter, the cashier, the kitchen and the owner work on the same order, each from their own screen.">
+<link rel="canonical" href="https://kerimqabil.me/nerdpos/">
+<link rel="alternate" hreflang="ar" href="https://kerimqabil.me/ar/nerdpos/">
+<meta property="og:title" content="NerdPOS: a point of sale for Egyptian restaurants">
+<meta property="og:description" content="A point of sale for Egyptian restaurants. The waiter, the cashier, the kitchen and the owner work on the same order, each from their own screen.">
+<meta property="og:image" content="https://kerimqabil.me/img/og-nerdpos.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body class="night">
+<header class="top wrap"><a class="me" href="../">Kareem Qabil</a><nav><a href="https://github.com/KareemQabil">GitHub</a><a href="https://www.linkedin.com/in/kerimqabil/">LinkedIn</a><a href="../ar/nerdpos/" lang="ar">العربية</a></nav></header>
+<main>
+<section class="hero wrap"><h1>One order, four people, no shouting.</h1><p class="lead">NerdPOS runs an Egyptian restaurant from the waiter’s tablet to the owner’s reports. Below is one evening in a made-up restaurant.</p></section>
+<section class="step wrap"><div class="txt"><h2>The waiter sees the room</h2><p>Who is seated, how long they have waited and what they owe so far. Table 6 has an order that has not gone to the kitchen yet. The amber tables are waiting for food.</p></div><img src="../img/nerdpos-floor.webp" width="2000" height="1250" alt="The waiter sees the room" ></section>
+<section class="step wrap"><div class="txt"><h2>The kitchen sees what to cook</h2><p>Orders arrive grouped by table and split by station. The side column adds up every open order, so the grill cooks three koftas once, not one per ticket. A late order turns amber, then red.</p></div><img src="../img/nerdpos-kitchen.webp" width="2000" height="1250" alt="The kitchen sees what to cook" loading="lazy"></section>
+<section class="step wrap"><div class="txt"><h2>The cashier sells without hunting</h2><p>Allergens, sold-out items and the menu for the current hour are on the tiles. Every main action has a key.</p></div><img src="../img/nerdpos-counter.webp" width="2000" height="1250" alt="The cashier sells without hunting" loading="lazy"></section>
+<section class="step wrap"><div class="txt"><h2>Payment takes one press</h2><p>The likely cash amounts are ready. Splitting the bill is on the same screen.</p></div><img src="../img/nerdpos-pay.webp" width="2000" height="1250" alt="Payment takes one press" loading="lazy"></section>
+<section class="step wrap"><div class="txt"><h2>The owner sees the day</h2><p>Sales against yesterday at the same hour, average check, unpaid checks and best sellers. Figures are marked provisional until the day is closed.</p></div><img src="../img/nerdpos-home.webp" width="2000" height="1250" alt="The owner sees the day" loading="lazy"></section>
+<section class="step wrap"><div class="txt"><h2>And what each dish really costs</h2><p>Recipes are tied to stock. Here nine dishes are flagged because their ingredients cost more than 40% of the price.</p></div><img src="../img/nerdpos-recipes.webp" width="2000" height="1250" alt="And what each dish really costs" loading="lazy"></section>
+<section class="step wrap"><div class="txt"><h2>Arabic first, English too</h2><p>The interface was designed right to left. Switching to English mirrors the layout, not only the words.</p></div><img src="../img/nerdpos-home-en.webp" width="2000" height="1250" alt="Arabic first, English too" loading="lazy"></section>
+<section class="rules wrap"><h2>Rules the screens follow</h2><dl><div><dt>Money is calculated in one place</dt><dd>Screens show prices, tax and totals. They never work them out.</dd></div><div><dt>Pressing twice does not charge twice</dt><dd>Each action carries its own ID, so a retry returns the first result.</dd></div><div><dt>Sensitive steps need a second person</dt><dd>Voiding a line that has reached the kitchen needs a manager’s approval, tied to that line.</dd></div><div><dt>The cashier counts first</dt><dd>The expected cash stays hidden until the drawer is counted.</dd></div></dl></section>
+<section class="wrap status"><h2>Where it stands</h2><p class="lead">The screens are a working prototype with made-up data and no server. The production system is in development with NestJS, Prisma and PostgreSQL. No restaurant uses it yet, and the source code is private.</p><p class="go"><a href="../">All work</a></p></section>
+</main>
+<footer class="wrap"><a class="big" href="https://www.linkedin.com/in/kerimqabil/">Get in touch on LinkedIn</a></footer>
+</body>
+</html>

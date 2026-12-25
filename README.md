@@ -1,3 +1,3 @@
-# kerimqabil.me
+# Portfolio pages
 
-My portfolio, in English and Arabic. Plain HTML and CSS, served by GitHub Pages.
+The project pages behind [kareemqabil.com](https://kareemqabil.com), in English and Arabic: [kareemqabil.github.io](https://kareemqabil.github.io). Plain HTML and CSS, served by GitHub Pages.
